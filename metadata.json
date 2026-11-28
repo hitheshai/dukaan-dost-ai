@@ -1,0 +1,6 @@
+{
+  "name": "Dukaan Dost AI",
+  "description": "Smart kirana store inventory, billing, voice assistant, and khata ledger management.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
